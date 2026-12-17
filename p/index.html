@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join me on Swan Chat</title>
+<meta name="description" content="You have been invited to Swan Chat, a private messaging app with Waves, Pairs and disappearing messages.">
+<meta name="theme-color" content="#8d6bc4">
+<meta property="og:title" content="Find me on Swan Chat">
+<meta property="og:description" content="Open this profile in Swan Chat, or download the app.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A6%A2%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+<script src="/site.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="/"><span class="mark">🦢</span> Swan Chat</a>
+    <nav><a href="/support.html">Help</a><a href="/privacy.html">Privacy</a></nav>
+  </header>
+
+  <main class="invite">
+    <div class="avatar" id="avatar">🦢</div>
+    <h1 id="title">Join Swan Chat</h1>
+    <div class="handle" id="handle"></div>
+    <p class="lead" id="lead">Swan Chat is a private messaging app with Waves, Pairs and disappearing messages.</p>
+
+    <div class="stack">
+      <a class="btn" id="openApp" href="#">Open in Swan Chat</a>
+      <a class="btn ghost" data-download href="#">⬇ Download the app</a>
+    </div>
+    <div class="note" id="hint">Opening the app... if nothing happens, you probably do not have it yet. Download it, then open this link again.</div>
+
+    <section class="card about" style="margin-top:26px">
+      <h3 style="margin-top:0">About Swan Chat</h3>
+      <ul>
+        <li>Realtime private chats with photos, files and locations</li>
+        <li>Waves: 24-hour photo and video stories with songs, GIFs and filters</li>
+        <li>Pairs, private chats and disappearing messages</li>
+        <li>Free, no ads, Android</li>
+      </ul>
+      <p class="note" style="margin-bottom:0">Read our <a href="/privacy.html">Privacy Policy</a>.</p>
+    </section>
+  </main>
+
+  <footer><a href="/">Home</a> · <a href="/support.html">Help &amp; Support</a> · <a href="/privacy.html">Privacy Policy</a></footer>
+</div>
+
+<script>
+(function () {
+  var params = new URLSearchParams(location.search);
+  var raw = (params.get("u") || "").trim().toLowerCase().replace(/^@/, "");
+  var valid = /^[a-z0-9_]{3,20}$/.test(raw);
+  var scheme = "swanchat";
+  var isAndroid = /android/i.test(navigator.userAgent);
+
+  var openBtn = document.getElementById("openApp");
+  var hint = document.getElementById("hint");
+
+  if (!valid) {
+    // No/invalid username: generic invite page, no app-open attempt.
+    openBtn.classList.add("hidden");
+    hint.textContent = "Download Swan Chat to get started.";
+    return;
+  }
+
+  document.title = "@" + raw + " is on Swan Chat";
+  document.getElementById("title").textContent = "Find me on Swan Chat";
+  document.getElementById("handle").textContent = "@" + raw;
+  document.getElementById("avatar").textContent = raw.charAt(0);
+  document.getElementById("lead").textContent =
+    "Open this profile in the Swan Chat app. Don't have it yet? Download it below.";
+
+  var appUrl = scheme + "://u/" + encodeURIComponent(raw);
+  // Android Chrome: an intent:// link opens the app if it is installed, and simply stays here if not.
+  var intentUrl = "intent://u/" + encodeURIComponent(raw) + "#Intent;scheme=" + scheme + ";end";
+
+  openBtn.setAttribute("href", isAndroid ? intentUrl : appUrl);
+  openBtn.addEventListener("click", function () {
+    hint.textContent = "Opening Swan Chat... if nothing happens, download the app first.";
+  });
+
+  if (isAndroid) {
+    // Try to open automatically (app installed -> profile opens). If not installed, the page just stays.
+    setTimeout(function () { location.href = intentUrl; }, 350);
+  } else {
+    openBtn.classList.add("hidden");
+    hint.textContent = "Swan Chat is an Android app. Open this link on your phone to view the profile.";
+  }
+})();
+</script>
+</body>
+</html>
