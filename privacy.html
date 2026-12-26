@@ -19,7 +19,7 @@
 
   <article class="legal">
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: 17 December 2026 · App: Swan Chat for Android</p>
+    <p class="meta">Effective date: 25 December 2026 · App: Swan Chat for Android</p>
 
     <p>Swan Chat ("we", "us", "the app") is a private messaging app. This policy explains what information the app collects, why, who can see it, and how you can delete it. By using Swan Chat you agree to this policy.</p>
 
@@ -28,18 +28,18 @@
       <tr><th>What</th><th>Why</th></tr>
       <tr><td><b>Account details</b>: the username you choose. The app creates an internal sign-in identifier from your username (for example <i>username@swanchat.app</i>). We do not ask for your real email address or phone number.</td><td>To create your account and sign you in. <b>We do not collect or keep your password.</b> Only a one-way hash of it is stored on the server, in a non-readable form that cannot be turned back into your password.</td></tr>
       <tr><td><b>Profile</b>: display name, profile photo, bio/status, online and last-seen status and Pairs.</td><td>To show your profile to other users and run app features.</td></tr>
-      <tr><td><b>Messages and media</b>: text, photos, files, contacts and locations you send, replies, read receipts, and your chat settings (wallpaper, pinned, hidden, private, disappearing mode).</td><td>To deliver your messages to the people you chat with.</td></tr>
+      <tr><td><b>Messages and media</b>: text, voice notes, photos, videos, files, contacts and locations you send, replies, read receipts and chat settings. Your chat messages and media are stored on our servers in encrypted format, so we cannot read them.</td><td>To deliver your messages to the people you chat with.</td></tr>
       <tr><td><b>Waves</b>: photos or videos you post, stickers, text, links, selected songs, filters, mentions, views and likes, and your private-wave audience list.</td><td>To show Waves to the people allowed to see them.</td></tr>
       <tr><td><b>Location</b>: your device location, only when you choose to share a location or add a location sticker, after Android asks for your permission.</td><td>To attach the place you picked to a message or Wave.</td></tr>
       <tr><td><b>Contacts</b>: only the contact card you pick to send. We do not upload your address book.</td><td>To send the contact you selected.</td></tr>
       <tr><td><b>Notification token</b>: a device token from Firebase Cloud Messaging.</td><td>To deliver push notifications to your phone.</td></tr>
       <tr><td><b>Safety data</b>: blocked users, reports you submit (who and which chat), and temporary blocks applied by the app owner.</td><td>To keep the community safe.</td></tr>
-      <tr><td><b>Saved songs and listening taste</b>: songs you save are stored in your account. Song suggestions are based on a small taste profile that is stored only on your phone.</td><td>To personalise the song picker.</td></tr>
-      <tr><td><b>Offline cache</b>: recent chats may be cached on your device so the app opens fast.</td><td>Speed and offline viewing. Private chats and disappearing messages are not cached.</td></tr>
+      <tr><td><b>Saved songs</b>: songs you save are stored in your account. Suggestions use a small taste profile kept only on your phone.</td><td>To personalise the song picker.</td></tr>
+      <tr><td><b>Offline cache</b>: recent chats may be cached on your phone so the app opens fast.</td><td>Speed. Private chats and disappearing messages are not cached.</td></tr>
     </table>
     <p>We do not use advertising, we do not sell your data, and we do not use analytics or tracking SDKs for ads.</p>
 
-    <p><b>How it is stored:</b> your messages, media and Waves are stored on our servers in encrypted form (encryption at rest) and travel over encrypted HTTPS connections, so the stored data is not readable as plain files. Passwords and recovery codes are kept only as one-way hashes.</p>
+    <p><b>How it is stored:</b> data is encrypted at rest on our servers and travels over HTTPS. Passwords and recovery codes are kept only as one-way hashes. Notifications show the sender name and only a label such as "New message" or "Photo".</p>
 
 <h2>2. Who can see your information</h2>
     <ul>
@@ -47,7 +47,7 @@
       <li><b>The app owner:</b> can view reports submitted by users and can read conversations with the official verified "Swan chat" account. The owner can also temporarily block or delete accounts that break the rules.</li>
       <li><b>Service providers</b> that run the app for us (see next section).</li>
     </ul>
-    <p><b>Please note:</b> encryption at rest protects the stored files and database from outside access, but messages are not yet end-to-end encrypted, so the service can technically process them to deliver them. Messages are protected in transit and by access rules on our servers, but they are not yet end-to-end encrypted. The password on Private chats is an access lock inside the app, not encryption.</p>
+    <p><b>End-to-end encryption:</b> text, voice notes, photos, videos, files, contacts and locations between people who both have secure keys are end-to-end encrypted: only the people in the chat can unlock them, so we cannot read them. Waves, profile photos, the details needed to deliver messages, and messages sent before secure keys were set up are not end-to-end encrypted; they are protected in transit and at rest and by access rules. Your secure keys are backed up with your recovery code; if you lose it and choose "Start fresh", older encrypted messages cannot be restored. The password on Private chats is an access lock, not encryption.</p>
 
     <h2>3. Third-party services</h2>
     <ul>
@@ -56,6 +56,8 @@
       <li><b>GIPHY</b> - when you search for GIFs, your search words are sent to GIPHY to return results.</li>
       <li><b>Apple iTunes Search</b> and <b>LRCLIB</b> - when you search for a song, your search words are sent to these services to return song previews and lyrics.</li>
       <li><b>Google Maps</b> - if you tap a location, Google Maps opens outside the app.</li>
+      <li><b>OpenStreetMap (Nominatim and Overpass)</b> - when you pick or search a location, the coordinates or place search words are sent to these services to return place names and nearby places.</li>
+      <li><b>MyMemory (translated.net)</b> - only if you translate a message to or from Punjabi.</li>
     </ul>
     <p>These providers have their own privacy policies.</p>
 
@@ -64,7 +66,7 @@
 
     <h2>5. Delete your account and data</h2>
     <p>You can delete your account yourself: open the app, go to <b>Settings</b>, choose <b>Delete account</b> and confirm. This permanently deletes your account, profile and the files you uploaded (profile photos, Waves and chat media). It cannot be undone. Copies of messages already delivered to other people, or cached on their devices, may remain until they clear them.</p>
-    <p>If you cannot open the app, contact us at the email below and we will delete your account after verifying it is yours.</p>
+    <p>If you cannot open the app, contact us using the WhatsApp or Instagram links below and we will delete your account after verifying it is yours.</p>
     <p>When you delete your account you may optionally tell us why. That feedback is stored without your user ID.</p>
 
     <h2>6. Your choices</h2>
@@ -73,7 +75,7 @@
       
       <li>Choose who sees your Waves, or post a Wave to a private audience.</li>
       <li>Block or report anyone.</li>
-      <li>Deny location or contacts permission in Android settings; the related features then will not work.</li>
+      <li>Deny location permission in Android settings; sharing a location then will not work.</li>
     </ul>
 
     <h2>7. Children</h2>
@@ -89,7 +91,7 @@
     <p>Questions, requests or account deletion help: <a href="https://wa.me/917275868302?s=t">WhatsApp +91 72758 68302</a> · <a href="https://www.instagram.com/yourswanchat?fqnt=OXpyMmt4djg2emxu">Instagram @yourswanchat</a> · <a href="/support.html">Help &amp; Support</a></p>
   </article>
 
-  <footer><a href="/">Home</a> · © <span id="year">2026</span> Swan Chat</footer>
+  <footer><a href="/">Home</a> · <a href="/terms.html">Terms of Use</a> · <a href="/delete-account.html">Delete account</a> · © <span id="year">2026</span> Swan Chat</footer>
 </div>
 </body>
 </html>
